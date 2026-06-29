@@ -1,2 +1,2 @@
-# Data-engineering-Zoomcamp-DataTalks.club
+# DE-Eng-Zoomcamp
 Workshop Codespaces.
